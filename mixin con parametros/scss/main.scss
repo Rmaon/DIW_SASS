@@ -1,0 +1,12 @@
+@mixin box($width, $height, $bg){
+    width: $width;
+    height: $height;
+    background-color: $bg;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    @include box(200px, 200px, red);
+}

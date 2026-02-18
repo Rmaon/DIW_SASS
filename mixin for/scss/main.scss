@@ -1,0 +1,13 @@
+
+@mixin generate-spacing($max){
+    @for $i from 1 through $max {
+        .m-#{$i} {
+            margin: #{$i}px;
+        }
+        .p-#{$i} {
+            padding: #{$i}px;
+        }
+    }
+}
+
+@include generate-spacing(20);

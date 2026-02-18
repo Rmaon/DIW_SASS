@@ -1,0 +1,25 @@
+@use "sass:map";
+
+
+$btn-size: (
+    "small": (
+        font-size: 0.75rem,
+        padding: 0.25rem 0.5rem
+    ),
+    "medium": (
+        font-size: 1rem,
+        padding: 0.5rem 1rem
+    ),
+    "large": (
+        font-size: 1.25rem,
+        padding: 0.75rem 1.5rem
+    )
+);
+
+@each $size, $properties in $btn-size {
+    .btn--#{$size} {
+        font-size: map.get($properties, font-size);
+        padding: map.get($properties, padding);
+    }
+}
+

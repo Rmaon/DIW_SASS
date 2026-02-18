@@ -1,0 +1,20 @@
+$colors: (
+    primary: #7cffe5,
+    success: #00cf48,
+    danger: #f00
+);
+
+@mixin generate-buttons($map){
+    @each $name, $color in $map {
+        .btn-#{$name} {
+            background-color: $color;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    }
+}
+
+@include generate-buttons($colors);
